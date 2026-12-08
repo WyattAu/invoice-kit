@@ -1,10 +1,10 @@
 # invoice-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Accounts-receivable invoicing for an SME ledger: three orthogonal document states, Peppol/EN 16931 arithmetic, per-jurisdiction rounding policy. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [invoice-kit](https://docs.rs/invoice-kit): v?, 
+- [invoice-kit](https://docs.rs/invoice-kit): v2.0.0, Accounts-receivable invoicing for an SME ledger: three orthogonal document states, Peppol/EN 16931 arithmetic, per-jurisdiction rounding policy
 
 ## Docs
 
