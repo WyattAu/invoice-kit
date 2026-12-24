@@ -3,6 +3,19 @@
 All notable changes to this project are documented here. Format: [Keep a
 Changelog](https://keepachangelog.com/): versions follow [semver](https://semver.org).
 
+## [Unreleased]
+
+## [2.0.1] - 2026-12-24
+
+### Changed
+
+- Tracks `double-entry 0.1.2` (the `Line.product` dimension). No behavioural
+  change to this crate: product tags are attribution-only and never enter an
+  invoice balance or allocation. Released so `pay-kit` can carry the tag
+  through settlements (`what-paid` groups revenue by it). Note: 2.0.0
+  shipped without a changelog entry; its content was the 2.0 rename and
+  API surface now documented on the release page.
+
 ## [1.1.1] - 2026-10-27
 
 ### Added
